@@ -1,7 +1,9 @@
 Here are some scenarios and recipies:
 
-### Adding authentication restriction
+### Auth restricted
+
 Redirects to route('login') if unauthenticated.
+
 ```php
 Filter::make('like')->exists()->auth(),
 ```
