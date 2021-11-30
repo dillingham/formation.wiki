@@ -1,4 +1,3 @@
-## Formation Routing
 Full resourceful controllers are available including soft delete endpoints.
 
 ```php
